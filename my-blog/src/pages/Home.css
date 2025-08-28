@@ -1,0 +1,16 @@
+.hero {
+    background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .blogs {
+    padding: 40px 20px;
+  }
+  
+  .about {
+    background: #f9f9f9;
+    padding: 40px 20px;
+  }
+  
